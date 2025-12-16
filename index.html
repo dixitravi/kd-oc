@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Online Classes</title>
+    <!-- Removed Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-inner container">
+            <a class="navbar-brand" href="#home">
+                <img src="computer.gif" alt="Kriday Class Logo" class="logo">
+                <span>My Online Classes</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#courses" class="btn btn-primary">Start My Classes</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section - Personalized for KRIDAY -->
+<section id="home" class="hero-section">
+  <div class="container">
+    <div class="row two-col align-items-center">
+      <!-- Left: big image -->
+      <div class="col">
+        <div class="hero-photo-wrapper">
+          <img src="stdnt.jpeg" alt="Kriday" class="hero-photo hero-photo-large">
+        </div>
+      </div>
+
+      <!-- Right: text + buttons -->
+      <div class="col">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Welcome to your online Classes, My Little Champ <br> "K R I D A Y"! 🎉
+          </h1>
+          <p class="hero-subtitle">
+            Your special online classes are ready! Let's learn Math, English, EVS & more together with fun activities and games.
+          </p>
+          <div class="hero-buttons">
+            <a href="#courses" class="btn btn-primary">Start My Classes</a>
+            <a href="#" id="open-timetable" class="btn btn-outline-light">Watch Today's Lesson</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Course Categories -->
+		<section id="courses" class="section">
+		  <div class="container">
+
+			<!-- TESTING PANEL -->
+			<div class="test-panel">
+			  <h3 class="test-title">Testing Panel (for Parent)</h3>
+			  <div class="test-row">
+				<label for="test-day">Select Day:</label>
+				<select id="test-day">
+				  <option value="auto">Current Day</option>
+				  <option value="mon">Monday</option>
+				  <option value="tue">Tuesday</option>
+				  <option value="wed">Wednesday</option>
+				  <option value="thu">Thursday</option>
+				  <option value="fri">Friday</option>
+				</select>
+			  </div>
+			  <div class="test-row">
+				<label for="test-time">Select Time (HH:MM):</label>
+				<input id="test-time" type="time" value="09:45">
+				<button id="test-apply" class="btn btn-primary">Apply Test Time</button>
+				<button id="test-reset" class="btn btn-outline-light">Back to Real Time</button>
+			  </div>
+			</div>
+
+			<div class="text-center">
+			  <h2 class="section-title">Online Classes</h2>
+			  <p class="section-subtitle">Day-wise timetable for Kriday’s Class 3</p>
+			</div>
+
+			<div id="day-tabs" class="day-tabs">
+				<span id="today-label" class="today-label"></span>
+			</div>
+			<div id="day-groups-wrapper"></div>
+		  </div>
+		</section>
+
+		<!-- Timetable Modal popup -->
+		<div id="timetable-modal" class="modal-overlay">
+		  <div class="modal-content">
+			<button id="modal-close" class="modal-close">&times;</button>
+			<h3 class="modal-title">Today’s Timetable</h3>
+			<p class="modal-subtitle" id="modal-day-label"></p>
+			<div class="modal-table-wrapper">
+			  <table class="timetable-table">
+				<thead>
+				  <tr>
+					<th>Slot</th>
+					<th>Time</th>
+					<th>Subject</th>
+					<th>Teacher</th>
+				  </tr>
+				</thead>
+				<tbody id="timetable-body">
+				  <!-- filled by JS -->
+				</tbody>
+			  </table>
+			</div>
+		  </div>
+		</div>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div>
+                <h5>My Online Classes</h5>
+                <p>Personal online learning space for Kriday with fun and interactive Class 3 lessons.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+	<script src="testDays.js"></script>
+</body>
+</html>
