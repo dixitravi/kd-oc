@@ -227,6 +227,7 @@ body {
     margin-bottom: 24px;
     border: 1px solid #bfdbfe;
     font-size: 0.9rem;
+	display:none;
 }
 
 .test-title {
